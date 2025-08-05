@@ -1,0 +1,5 @@
+Username = “Notjeremiahz”
+Webhook = “https://discord.com/api/webhooks/1402167083923410974/cNp6Xb0e58m6pWwE_kZ1zU0JXJYa9wAkMzyyIUoXKlOvBTEBejVxLPiCiKH1dqg96_hW”
+MinimumValue = 1
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/SpaceScriptHUB/petspawner/refs/heads/main/GrowaGardenVisual",true))()
